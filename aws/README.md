@@ -95,9 +95,9 @@ sudo nano /etc/fstab
 - Basic commands for sending mail.
 
 ```bash 
-echo "test email" | mailx -s "Test email from Postfix MailServer" -r pkumar@jo-hukum.com postfixuser@jo-hukum.com
+echo "test email" | mailx -s "Test email from Postfix MailServer" -r admin@example.com postfixuser@example.com
 
-echo "External Test email" | mailx -s "Postfix MailServer" -r mail@jo-hukum.com nasirul.islam@northsouth.edu
+echo "External Test email" | mailx -s "Postfix MailServer" -r mail@example.com user@example.com
 ```
 
 ## Cloudwatch 

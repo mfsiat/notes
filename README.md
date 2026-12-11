@@ -83,6 +83,10 @@ A personal knowledge base covering Linux, DevOps, cloud, databases, web developm
 - Large data and media assets (`*.csv`, `*.mp4`) are intentionally excluded from Git. Any local copies are kept on disk but not tracked.
 - Some topics include a `readme.md` with additional detail; others are single-file notes.
 
+## Environment variables
+
+Credentials are not stored in this repository. Copy [`.env.example`](https://github.com/mfsiat/notes/blob/master/.env.example) to `.env` locally and fill in the values you need. The `.env` file is git-ignored.
+
 ## License
 
 [MIT](LICENSE)

@@ -2,6 +2,18 @@
 *.mp4
 *.csv
 
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials
+secrets/
+
 # OS files
 .DS_Store
 Thumbs.db
@@ -15,3 +27,10 @@ Thumbs.db
 # Python
 __pycache__/
 *.py[cod]
+
+# Jekyll build output
+_site/
+.jekyll-cache/
+.sass-cache/
+.bundle/
+vendor/bundle/

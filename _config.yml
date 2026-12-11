@@ -1,0 +1,27 @@
+title: Notes
+description: Personal notes on Linux, DevOps, cloud, databases, and programming.
+theme: jekyll-theme-architect
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+
+# Keep code samples containing {{ ... }} literal instead of
+# interpreting them as Liquid template tags.
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      render_with_liquid: false
+
+exclude:
+  - .github
+  - cse_435_assignment
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

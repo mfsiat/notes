@@ -13,8 +13,8 @@
 - Objects (also known dictionaries in other languages)
 ```js
 const obj = {
-  name: "Siat",
-  email: "siat@ymail.com"
+  name: "John Doe",
+  email: "john@example.com"
 }
 console.log(obj.name)
 ```

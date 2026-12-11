@@ -34,11 +34,11 @@
 - tilix
 - updated react-scripts directories for react scripts permission
 - **Postman**
-- added mysql password ( Logic1.92 )
+- added mysql root password (stored in a password manager / `$MYSQL_ROOT_PASSWORD`)
 - binwalk (tool for analyzing, reverse engineering, and extracting firmware images)
 ```bash
 sudo mysql -u root -p
-password: Logic1.92
+password: $MYSQL_ROOT_PASSWORD
 ```
 
 ## Usage

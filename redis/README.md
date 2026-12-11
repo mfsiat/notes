@@ -115,10 +115,11 @@ lpop people
 - [Using Elasticache as redis as in memory key-value store](https://docs.aws.amazon.com/opsworks/latest/userguide/other-services-redis.html)
 - [Elasticache cheat sheet](https://tutorialsdojo.com/aws-cheat-sheet-amazon-elasticache/)
 
-## Trash 
+## Credentials
 
-```bash 
- AKIATFUNX4ATTLPXU343
+Never commit real credentials. Use environment variables instead:
 
- N1CHRgQ79Uy08aCm6v3t2huxN9SD5nG0iLkfrafQ
+```bash
+export AWS_ACCESS_KEY_ID="<your-aws-access-key-id>"
+export AWS_SECRET_ACCESS_KEY="<your-aws-secret-access-key>"
 ```

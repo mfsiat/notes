@@ -1,0 +1,17 @@
+# Large binary/data files (kept locally, not tracked)
+*.mp4
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]

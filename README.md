@@ -1,74 +1,88 @@
-# Some Basics
+# Notes
 
-### Publish a webpage on *GitHub Pages*	
- To publish a webpage on github pages we can simply name the repositry on this syntax __username.repoName.io__ or we can just go to the settings page and there is an option for publish our webpage on github pages. 
+A personal knowledge base covering Linux, DevOps, cloud, databases, web development, and AI tooling. Notes are written as quick references and command cheat sheets accumulated since 2019.
 
-### Git Basics:
+## Contents
 
-* To completely remove a tracked folder or file from being tracked again.
- ![](inc/gitBasics.PNG)
+### Getting started
+- [Basics: Git and Linux commands](basics.md)
+- [Useful links](usefull-links.md)
+- [Git cheatsheet](git.md)
+- [Other notes](others.md)
 
-* When we have large files bigger than 100 mb which could not be uploaded via git we do
-```git
-git filter-branch --index-filter 'git rm --cached --ignore-unmatch bigfile_name'
-```
+### Linux and shell
+- [Linux notes](linux/readme.md)
+- [Linux apps installed on Ubuntu](linux/installed_on_ubuntu.md)
+- [iptables](linux/iptables.md)
+- [Shell scripting basics](shell_script_basics/readme.md)
+- [Linux Foundation: intro to cloud computing](linux-foundation-intro-cloud-computing/readme.md)
 
+### Git, GitHub, and CI/CD
+- [Git](git/readme.md)
+- [GitHub Actions](github-actions/readme.md)
+- [Jenkins](jenkins/README.md)
 
+### Containers and orchestration
+- [Docker](docker/README.md)
+- [Docker: Udemy course notes](docker/course-udemy.md)
+- [Docker cheatsheet](docker/docker.md)
+- [Kubernetes](kubernetes/readme.md)
 
-### Linux commands 
+### Servers and infrastructure
+- [Nginx](nginx/readme.md)
+- [Apache](apache/readme.md)
+- [Certbot / SSL](certbot/readme.md)
+- [Ansible](ansible/README.md)
+- [DevOps](DevOps/README.md)
 
-* To know any commands just type 
-```bash 
-man cp
-```
+### Cloud
+- [AWS](aws/README.md)
+- [AWS CLI](aws/aws-cli.md)
+- [EC2 setup with httpd and MySQL](aws/ec2_basic_setup_httpd_mysql.md)
+- [AWS migration](aws/MIgrationInAWS.md)
+- [s3fs](aws/s3fs.md)
 
-* systemctl - this commands uses for various system purpose. 
-```bash
-sudo systemctl status apache2
-```
+### Databases
+- [PostgreSQL](PostgreSQL/readme.md)
+- [PostgreSQL architecture](PostgreSQL/postgres-architecture.md)
+- [MySQL](mysql/README.md)
+- [MongoDB](mongoDB/README.md)
+- [Redis](redis/README.md)
+- [Database concepts](database/readme.md)
+- [Database sync](db-sync/readme.md)
+- [Metabase](metabase/readme.md)
 
-* pwd - print working directory 
+### Search
+- [Elasticsearch](elasticsearch/README.md)
+- [Complete Guide to Elasticsearch (course notes)](elasticsearch/complete-guide-to-elasticsearch/README.md)
 
-* mkdir - make directory 
+### Programming
+- [JavaScript notes](JS_notes.md)
+- [JavaScript snippets](js/index.js)
+- [Data structures](DS.md)
+- [jQuery](jquery/README.md)
+- [React crash course](reactCrashCourse.md)
+- [React (Dev Ed crash course)](react_devEd_crashcourse.md)
+- [React hooks](React_Hooks.md)
+- [React notes](react_notes.md)
+- [React Native](react-native/react-native.md)
+- [React Navigation](react-native/react-navigation.md)
+- [Vue.js crash course](vue_js_crashcourse.md)
+- [Express crash course](express_crashCourse.md)
+- [PHP / Laravel](php_laravel/README.md)
+- [Python 3 basics](python3_basics.md)
+- [PM2 cheatsheet](pm2-cheatsheet.md)
+- [Design patterns](desing-pattern/readme.md)
+- [HackerRank solutions](hackerank/CPP.md)
 
-* ls -a - show all folder and files including hidden files. 
+### AI and LLM
+- [LLM R&D prompts](llm-rnd/prompt.md)
 
-* To copy a file : 
-```bash 
-cp target_file new_file
-```
+## Repository notes
 
-* To move a file : this also renames the file
-```bash 
-mv target_file new_file
-```
+- Large data and media assets (`*.csv`, `*.mp4`) are intentionally excluded from Git. Any local copies are kept on disk but not tracked.
+- Some topics include a `readme.md` with additional detail; others are single-file notes.
 
-* To move within a directory : 
-```bash 
-mv targetfile target_directory
-```
+## License
 
-* To delete a file : just rm directory/file name **beware there is no asking so there gone means gone** 
-
-* To copy a directory we need to use **-R**. It mainly forces our commands. 
-
-* **Find Command**: just uses the find command. there are lots of options on find
-```bash 
-# find all directories on current directory
-find . -type d 
-# find all files on current directory
-find . -type f
-# find file with a name on current directory 
-find . -type f -name "filename.txt"
-# using wild card or same name which i dont know 
-find . -type f -name "samename*"
-# -name is case sensitive so make it insensitive 
-find . -type f -iname "test*" 
-
-```  
-
-* Files that are modified: We can also find this files using time limit. like files that are modified in the last hour or 10 minutes etc. 
-```bash 
-find . -type f -min -10
-```
-
+[MIT](LICENSE)

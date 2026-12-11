@@ -5,13 +5,13 @@
 > mysql -u root
 
 - To create database
-> create database database_name;
+> create database mydb;
 
 - To view the database
 > show databases;
 
 - To select a db
-> use database_name;
+> use mydb;
 
 - To view a table
 > show tables;
@@ -29,11 +29,11 @@
 ```
 - To assign a table with all access 
 ```
-> grant all on database_name.* to 'username'@'localhost';
+> grant all on mydb.* to 'username'@'localhost';
 ```
 - To assign a table with specific access
 ```
-> grant select on database_name.table_name to 'username'@'localhost';
+> grant select on mydb.table_name to 'username'@'localhost';
 ```
 - Some notes 
 ```
